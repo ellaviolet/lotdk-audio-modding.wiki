@@ -4,7 +4,7 @@ Download the audio files (excluding non English VO, though that can easily be ex
 
 ## Sections
 
-Music
+[Music](https://github.com/ellaviolet/lotdk-audio-modding/wiki/Music)
 
 SFX
 

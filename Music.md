@@ -1,4 +1,3 @@
-| Description  | Event (TXTP) Name |
-| ------------- | ------------- |
-| Menu Music  | 3260968109-1547-event  |
-| Content Cell  | Content Cell  |
+| Description  | Event (TXTP) Name | .wem Files |
+| ------------- | ------------- | ------------- |
+| Menu Music  | 3260968109-1547-event (1596017554=4212191649) (3377117863=721891307).txtp  | 753426001, 651960186 |

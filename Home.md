@@ -6,6 +6,6 @@ Download the audio files (excluding non English VO, though that can easily be ex
 
 [Music](https://github.com/ellaviolet/lotdk-audio-modding/wiki/Music)
 
-SFX
+[SFX](https://github.com/ellaviolet/lotdk-audio-modding/wiki/SFX)
 
 VO
